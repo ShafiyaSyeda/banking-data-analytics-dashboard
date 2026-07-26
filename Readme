@@ -1,0 +1,52 @@
+Bank Transaction Analytics Dashboard
+A complete financial analytics dashboard built using a Kaggle banking transactions dataset and Microsoft Excel.
+This project demonstrates practical skills in data cleaning, transformation, pivot‑based analysis, KPI creation, and dashboard storytelling.
+📌 Project Objective
+Analyze banking transaction data to uncover trends in spending, income, transaction types, and geographical distribution — and present insights through an interactive Excel dashboard.
+
+📊 Key Performance Indicators (KPIs)
+Total Transactions: 6,567
+Current Balance: $8,410
+Total Amount Received: $503,203
+Total Amount Spent: $511,117
+Maximum Credit Transaction: $83,841
+Maximum Debit Transaction: $84,000
+
+🔍 Key Insights
+1. Transaction Activity
+The dataset contains 6,567 transactions across multiple years, offering a detailed view of financial behavior.
+2. Spending vs Income
+Total spending ($511,117) slightly exceeds total income ($503,203), indicating a negative cash flow during the analyzed period.
+3. Transaction Type Analysis
+Debit transactions dominate overall activity, while credit transactions represent incoming funds such as salary, reimbursements, and refunds.
+4. Category‑Wise Analysis
+Spending is distributed across multiple categories, with a few categories contributing the highest share of total transaction value.
+5. Monthly Trend
+Transaction values fluctuate month‑to‑month, showing seasonal variations in spending and income patterns.
+6. Country‑Wise Distribution
+The majority of transactions occur in a few countries, with the USA showing the highest activity.
+
+💡 Business Recommendations
+Monitor high‑spending categories to identify cost‑saving opportunities.
+Track monthly spending and income trends for better budgeting and forecasting.
+Investigate unusually high debit transactions to ensure validity and prevent financial risk.
+Continue analyzing regional transaction patterns to understand geographical behavior.
+
+🛠 Excel Features Used
+Data Cleaning & Transformation
+Excel Tables
+IF, TEXT, MONTH, YEAR, WEEKDAY Functions
+Pivot Tables
+Pivot Charts
+Slicers
+Interactive Dashboard
+KPI Cards
+Data Validation
+
+📁 Project Files
+Dashboard Excel File
+Screenshots
+README Documentation
+🔗 Kaggle Dataset
+https://www.kaggle.com/datasets/ank1r0/bank-transactions-dataset
+📌 Screenshots
